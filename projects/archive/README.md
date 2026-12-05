@@ -12,3 +12,16 @@
 - 固件：`firmware/`，PlatformIO 环境 `mijia_panel`，最后一次实测烧录 COM6 通过。
 - 已知小问题：WiFi 键盘第三行曾越界，已在存档前修复；图标 `‹/⇧/🔒` 已改为图元手绘。
 - 硬件：`硬件设计/` 评审意见、BOM、引脚表；`外壳设计/` CAD 与打样文档。
+
+### 手动重烧米家固件（已实测）
+
+镜像头是 **DIO**，手动 esptool 时必须用 `--flash_mode dio`；用 `qio` 会把头部改成 QIO，
+芯片停在 `ets_loader.c 78` 循环重启。
+
+```powershell
+cd display-3.5in-v1\firmware\.pio\build\mijia_panel
+esptool --chip esp32s3 -p COM6 -b 460800 write_flash --flash_mode dio --flash_size 16MB `
+  0x0 bootloader.bin 0x8000 partitions.bin 0x10000 firmware.bin
+```
+
+从 CarPlay 固件切回来时，先 `-e` 整片擦除再写，避免残留的 otadata/分区布局；擦除会清掉 NVS（WiFi 密码要重配）。
