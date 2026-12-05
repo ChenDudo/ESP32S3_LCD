@@ -391,7 +391,7 @@ void buildCards() {
   // 气压：BMP280（本机）
   if (dev.bmp280) {
     char d[96];
-    snprintf(d,sizeof(d),"BMP280  I2C 0x%02X\n气压 + 板载温度\n包含内置温度补偿", dev.bmp280Addr);
+    snprintf(d,sizeof(d),"BMP280  I2C 0x%02X\n气压 · 芯片温度 %.1f℃\n温度仅用于内部补偿", dev.bmp280Addr, dev.bmp280T);
     pushCard(CardKind::PRES, "BMP280", dev.bmp280P, "%.0f", "hPa", "BMP280",
              dev.bmp280Ok, d);
   }
