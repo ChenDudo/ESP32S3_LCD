@@ -7,3 +7,5 @@ dependencies.lock.bak
 # 由 scripts/fetch_h264_mirror.py 与 scripts/fetch_openh264.py 拉取，不入库
 external/
 artifacts/
+secrets/
+build.log
