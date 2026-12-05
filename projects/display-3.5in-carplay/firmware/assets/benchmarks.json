@@ -1,0 +1,20 @@
+[
+  {
+    "name": "bench_320x192",
+    "width": 320,
+    "height": 192,
+    "frames": 60,
+    "first_i420_crc32": "4e2650c4",
+    "sha256": "9354f0ee30e974685649bfd079caf8dca0fcf8649d6882e5a990d101932cd42e",
+    "bytes": 111257
+  },
+  {
+    "name": "bench_800x480",
+    "width": 800,
+    "height": 480,
+    "frames": 30,
+    "first_i420_crc32": "c5b42fba",
+    "sha256": "f7ef5d427d688f316a290c5e151f90c678e57c82a52447eedeae5950726b3ca4",
+    "bytes": 209177
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "width": 160,
+  "height": 96,
+  "frames": 4,
+  "first_i420_crc32": "63a82112",
+  "i420_crc32": [
+    "63a82112",
+    "13b5fcce",
+    "52bae09d",
+    "bc3afd77"
+  ],
+  "bytes": 6222,
+  "sha256": "3d6ae0403b776ba789edc40c79b0a05d5911037a3034adab60291f7500f99911"
+}

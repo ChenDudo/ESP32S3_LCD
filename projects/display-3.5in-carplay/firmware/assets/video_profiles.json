@@ -1,0 +1,6 @@
+[
+  {"width":320,"height":192,"fps":8,"label":"320x192","experimental":false},
+  {"width":400,"height":240,"fps":8,"label":"400x240","experimental":false},
+  {"width":480,"height":288,"fps":6,"label":"480x288","experimental":false},
+  {"width":640,"height":384,"fps":5,"label":"640x384","experimental":false}
+]
