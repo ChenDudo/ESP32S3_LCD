@@ -6,7 +6,8 @@
 # 说明：GitHub 直连/Release 资源在本机不可用，所以工具链走 dl.espressif.com 镜像；
 #       IDF 子模块是用 codeload tarball 补的，没有 .git 元数据，构建时跳过 submodule 检查。
 
-$ErrorActionPreference = 'Stop'
+# 注意：不要让 EAP=Stop 把 cmake/idf 写到 stderr 的普通 message 当成终止错误（PS 5.1 的行为）
+$ErrorActionPreference = 'Continue'
 $env:IDF_PATH           = 'D:\esp\esp-idf-v5.5.5'
 $env:IDF_TOOLS_PATH     = 'D:\esp\.espressif'
 $env:IDF_PYTHON_ENV_PATH= 'D:\esp\.espressif\python_env\idf5.5_py3.13_env'

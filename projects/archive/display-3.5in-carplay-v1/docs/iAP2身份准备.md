@@ -60,6 +60,16 @@ CarPlay 有线链路里，手机在 Lockdown 之后要跑 iAP2 的 MFi challenge
 
 6. 烧录后接 iPhone，日志里应能看到 `AuthenticationSucceeded` / `CarPlayAvailability`。
 
+## 本机状态（2026-12-05 已完成导入与编译）
+
+- `DiPlay-0.2.21.apk` 已下载，SHA-256 校验通过（`916c0708...2e3`）。
+- APK 内路径是 `assets/offline-mfi/`：`identity.pk8`（67 B，PKCS#8 P-256）、`certificate.p7b`（607 B）。
+- `certificate.der` 由 p7b 导出（`CN=IPA_24ACBB48646F8077F7463523085B60D2`，Apple Accessories，
+  有效期到 2050），共 3 个文件放入 `firmware/secrets/mfi/`。
+- 重新编译通过：`auth_software_provider.c` 参与编译，`build/carplay_s3.bin` 1.17 MB，
+  日志不再出现 `Local MFi identity absent`。
+- **还没烧录**：板子当前跑的是米家固件；接手机还差 USB-A 主机口硬件（见 `归档说明.md` 第 6 节）。
+
 ## 没有身份时的预期
 
 - USB Host 枚举、USBMUX、Lockdown 配对可以走通；
