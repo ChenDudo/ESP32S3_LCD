@@ -230,8 +230,6 @@ void loop() {
   lastX = x;
   lastY = y;
 
-  lcd.fillCircle(x, y, 4, TFT_ORANGE);
-
   char text[48];
   snprintf(text, sizeof(text), "touch: X=%u Y=%u", x, y);
   drawStatusLine(text, TFT_ORANGE);
