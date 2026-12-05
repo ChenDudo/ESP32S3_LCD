@@ -5,6 +5,7 @@
 | 项目 | 目录 | 存档时间 | 说明 |
 |---|---|---|---|
 | ESP32-S3 + 3.5″ 触摸屏终端 v1 | [`display-3.5in-v1/`](display-3.5in-v1/) | 2026-12-05 | 米家风格面板固件（SHT41/AHT20/TMP117/BMP280 + WiFi 配网 + 虚拟键盘），硬件 Rev I 已打样 |
+| 3.5″ CarPlay 显示终端 v1 | [`display-3.5in-carplay-v1/`](display-3.5in-carplay-v1/) | 2026-12-05 | 移植 Carplay-S3：i80 ST7796 显示、GT1151Q 触摸、内嵌测试流视频链路已实测；USB 手机链路待重画电路，详见 `docs/归档说明.md` |
 
 ## 存档时的状态
 

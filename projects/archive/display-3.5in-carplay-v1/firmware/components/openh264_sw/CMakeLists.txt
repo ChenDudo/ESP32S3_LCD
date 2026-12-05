@@ -62,5 +62,5 @@ idf_component_register(SRCS ${common} ${decoder}
     INCLUDE_DIRS "${root}/codec/api" "${root}/codec/api/wels"
     PRIV_INCLUDE_DIRS "${root}/codec/common/inc" "${root}/codec/decoder/core/inc" "${root}/codec/decoder/plus/inc" "${CMAKE_CURRENT_BINARY_DIR}"
     REQUIRES pthread heap esp_timer)
-target_compile_options(${COMPONENT_LIB} PRIVATE -O2 -fno-strict-aliasing -Wno-error -Wno-unused-function -Wno-unused-variable)
+target_compile_options(${COMPONENT_LIB} PRIVATE -O2 -fno-strict-aliasing -Wno-error -Wno-unused-function -Wno-unused-variable -Wno-error=format -Wno-format)
 target_compile_definitions(${COMPONENT_LIB} PRIVATE GENERATED_VERSION_HEADER=1)

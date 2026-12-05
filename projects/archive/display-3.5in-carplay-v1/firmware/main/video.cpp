@@ -77,3 +77,7 @@ void video_benchmark() {
     run_sample("bench_320x192",small_start,small_end,0x4e2650c4,60);
     run_sample("bench_800x480",large_start,large_end,0xc5b42fba,30);
 }
+
+void video_smoke_test() {
+    run_sample("reference_320x240", sample_start, sample_end, 0x012307b1, 40);
+}

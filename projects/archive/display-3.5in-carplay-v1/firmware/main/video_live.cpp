@@ -251,7 +251,9 @@ extern "C" esp_err_t video_live_frame_timed(const uint8_t *p,size_t n,uint64_t s
     if (wait_idr && (!idr || !config_size)) { ++dropped; xSemaphoreGive(mutex); return ESP_OK; }
     auto *data=static_cast<uint8_t *>(heap_caps_malloc(prefix+n+64,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT));
     if (!data) { ++dropped; clear_locked(); xSemaphoreGive(mutex); return ESP_OK; }
-    if (prefix) memcpy(data,config,prefix); memcpy(data+prefix,p,n); memset(data+prefix+n,0,64);
+    if (prefix) memcpy(data, config, prefix);
+    memcpy(data + prefix, p, n);
+    memset(data + prefix + n, 0, 64);
     Frame f{data,prefix+n,epoch.load(),esp_timer_get_time(),lag};
     if (xQueueSend(frames,&f,0)==pdTRUE) { queued_bytes+=f.size; wait_idr=false; if (idr) recovery_requested=false; }
     else { free(data); ++dropped; clear_locked(); }

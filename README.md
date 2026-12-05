@@ -7,7 +7,7 @@
 | 项目 | 目录 | 状态 | 一句话 |
 |---|---|---|---|
 | ESP32-S3 + 3.5″ 触摸屏终端（存档） | [`projects/archive/display-3.5in-v1/`](projects/archive/display-3.5in-v1/) | **已归档** | ATK-MD0350 电容屏，自绘底板 + 全覆盖外壳，Rev I 定稿 |
-| 3.5″ CarPlay 显示终端 | [`projects/display-3.5in-carplay/`](projects/display-3.5in-carplay/) | 立项 | 移植 Carplay-S3 的显示/视频链路，480×320 屏 |
+| 3.5″ CarPlay 显示终端（存档） | [`projects/archive/display-3.5in-carplay-v1/`](projects/archive/display-3.5in-carplay-v1/) | **已归档** | 移植 Carplay-S3：i80 显示/GT1151Q 触摸/视频管线已通，USB 手机链路待重画电路 |
 | 小智 AI 板 | [`projects/xiaozhi-ai-board/`](projects/xiaozhi-ai-board/) | 设计阶段 | ESP32-S3 语音终端，侧壁三向拨轮 + 1.3″ 240×240 屏 + TF 卡，自制 PCB |
 
 ## 目录约定

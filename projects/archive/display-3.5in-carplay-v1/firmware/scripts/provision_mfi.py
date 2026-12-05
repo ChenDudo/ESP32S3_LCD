@@ -26,5 +26,5 @@ for name in names:
 for name in names:
     shutil.copyfile(args.source/name, dest/name)
 # PlatformIO must rerun CMake when credentials are first provisioned after a build.
-(root/'src/CMakeLists.txt').touch()
+(root/'main/CMakeLists.txt').touch()
 print('Local identity provisioned; key contents omitted. Rebuild firmware to include it.')
